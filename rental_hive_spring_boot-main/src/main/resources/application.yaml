@@ -1,0 +1,32 @@
+
+# Server Configuration
+server:
+  port: 8084
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Spring Configuration
+spring:
+
+  #to enable colors when you run your app outside intellij
+  output:
+    ansi:
+      enabled: always
+  # Database Configuration
+  datasource:
+    url: jdbc:postgrsql://localhost:5432/rentalhive?createDatabaseIfNotExist=true
+    username: postgres
+    password: Aditya2001
+  jpa:
+    show-sql: true
+    hibernate:
+      dialect: org.hibernate.dialect.PostgreSQLDialect
+      ddl-auto: create
+  liquibase:
+    enabled: false
+    change-log: db/master.xml
+
+
+
+
